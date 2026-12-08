@@ -1,0 +1,7 @@
+# Core activity registration functionality
+/src/app.py @xln1097960722-hash
+/src/backend/database.py @xln1097960722-hash
+/src/backend/routers/auth.py @xln1097960722-hash
+
+# Frontend assets
+/src/static/ @xln1097960722-hash
